@@ -24,6 +24,9 @@
 #ifndef __STM32F4xx_HAL_CONF_H
 #define __STM32F4xx_HAL_CONF_H
 
+#ifdef __cplusplus
+ extern "C" {
+#endif
 
 /* Exported types ------------------------------------------------------------*/
 /* Exported constants --------------------------------------------------------*/
@@ -485,5 +488,8 @@
   #define assert_param(expr) ((void)0U)
 #endif /* USE_FULL_ASSERT */
 
+#ifdef __cplusplus
+}
+#endif
 
 #endif /* __STM32F4xx_HAL_CONF_H */
