@@ -155,8 +155,9 @@ void bmi088_init(void) {
   BMI088_ACCEL_NS_H();
 }
 
-uint8_t accel[6];
-uint8_t gyro[6];
+
+uint8_t counter = 0;
+
 /* USER CODE END 0 */
 
 /**
@@ -191,7 +192,9 @@ int main(void)
   MX_TIM6_Init();
   MX_SPI1_Init();
   /* USER CODE BEGIN 2 */
+
   bmi088_init();
+  HAL_TIM_Base_Start_IT(&htim6);
   /* USER CODE END 2 */
 
   /* Infinite loop */
@@ -199,9 +202,9 @@ int main(void)
   while (1)
   {
     /* USER CODE END WHILE */
-    bmi088_accel_read_reg(0x12, accel, 6);
-    bmi088_gyro_read_reg(0x02, gyro, 6);
+    //acc_calculate();
     /* USER CODE BEGIN 3 */
+
   }
   /* USER CODE END 3 */
 }
