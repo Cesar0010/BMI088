@@ -22,10 +22,6 @@
 #ifndef __MAIN_H
 #define __MAIN_H
 
-#ifdef __cplusplus
-extern "C" {
-#endif
-
 /* Includes ------------------------------------------------------------------*/
 #include "stm32f4xx_hal.h"
 
@@ -53,7 +49,8 @@ extern "C" {
 void Error_Handler(void);
 
 /* USER CODE BEGIN EFP */
-
+void bmi088_gyro_read_reg(uint8_t reg, uint8_t *rx_data, uint8_t length);
+void bmi088_accel_read_reg(uint8_t reg, uint8_t *rx_data, uint8_t length);
 /* USER CODE END EFP */
 
 /* Private defines -----------------------------------------------------------*/
@@ -66,8 +63,6 @@ void Error_Handler(void);
 
 /* USER CODE END Private defines */
 
-#ifdef __cplusplus
-}
-#endif
+
 
 #endif /* __MAIN_H */
