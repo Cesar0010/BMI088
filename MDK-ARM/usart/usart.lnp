@@ -1,6 +1,7 @@
 --cpu=Cortex-M4.fp.sp
 "usart\startup_stm32f407xx.o"
 "usart\callback.o"
+"usart\rcc.o"
 "usart\main.o"
 "usart\gpio.o"
 "usart\dma.o"

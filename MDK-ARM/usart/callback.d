@@ -30,3 +30,5 @@ usart\callback.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfun
 usart\callback.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h
 usart\callback.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h
 usart\callback.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h
+usart\callback.o: ..\Core\Src\RCC.h
+usart\callback.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
